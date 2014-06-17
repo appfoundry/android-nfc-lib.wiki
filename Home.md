@@ -43,3 +43,4 @@ There is an `NfcActivity`, which you can easily extend and gain the already pars
 This activity automatically registers itself in the Foreground Dispatch mode in order to capture all intents launched by the Android OS with action `NfcAdapter.ACTION_NDEF_DISCOVERED`, and upon receiving a message, the parsed messages will be available through the method `getNfcMessages()`.
 
 Of course, in order to use this, you'll first have to call the super implementation of the method you're overriding. (e.g. : `onNewIntent(Intent intent)`)
+
