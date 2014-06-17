@@ -2,12 +2,12 @@
 
 |Home | Reading NFC Tags | Writing NFC Tags | Creating NdefMessages | Exception Handling 
 |:--:|:---:|:---:|:---:|:---:
-|[How it works](Home.md)|[Reading](ReadUtility.md)|[Writing](WriteUtility.md)|[NdefMessages](NdefMessage.md) |**Exceptions**
+|[How it works](Home)|[Reading](ReadUtility)|[Writing](WriteUtility)|[NdefMessages](NdefMessage) |**Exceptions**
 
 ## Exception Handling
----
 
 ### Synchronous
+***
 When executing an NFC write job synchronously, the method's signature clearly shows what will happen when an unexpected situation occurs.
 
 ```java
@@ -31,6 +31,7 @@ When executing an NFC write job synchronously, the method's signature clearly sh
 So, when calling any of the synchronous write methods, you'll have to declare catch clauses which should handle these errors.
 
 ### Asynchronous
+***
 Since an exception thrown from another thread is hardly convenient, we chose to implement a callback method `onError(Exception e)`.
 
 ``` java
