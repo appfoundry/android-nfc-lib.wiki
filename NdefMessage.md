@@ -2,10 +2,9 @@
 
 |Home | Reading NFC Tags | Writing NFC Tags | Creating NdefMessages | Exception Handling 
 |:--:|:---:|:---:|:---:|:---:
-|[How it works](Home.md)|[Reading](ReadUtility.md)|[Writing](WriteUtility.md)|**NdefMessages** |[Exceptions](ExceptionHandling.md)
+|[How it works](Home)|[Reading](ReadUtility)|[Writing](WriteUtility)|**NdefMessages** |[Exceptions](ExceptionHandling)
 
 ## NdefMessage
----
 
 This class is used to create the NdefMessages and provides several handy methods.
 You can create an instance of this class, call a method e.g. `createEmail()`, pass on the parameters, and be sure the returned NdefMessage is formatted with the correct `Type Name Field` and `Record Type Definition`.
