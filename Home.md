@@ -2,7 +2,7 @@
 
 |Home | Reading NFC Tags | Writing NFC Tags | Creating NdefMessages | Exception Handling 
 |:--:|:---:|:---:|:---:|:---:
-|**How it works**|[Reading](ReadUtility.md)|[Writing](WriteUtility.md)|[NdefMessages](NdefMessage.md) |[Exceptions](ExceptionHandling.md)
+|**How it works**|[Reading](ReadUtility)|[Writing](WriteUtility)|[NdefMessages](NdefMessage) |[Exceptions](ExceptionHandling)
 
 ## How this works
 The Android OS will, when your application's manifest defines that you want to receive certain intents, dispatch this just as if you download a file of a certain type, and have no default installed.
