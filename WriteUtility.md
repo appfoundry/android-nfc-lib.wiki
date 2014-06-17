@@ -2,12 +2,9 @@
 
 |Home | Reading NFC Tags | Writing NFC Tags | Creating NdefMessages | Exception Handling 
 |:--:|:---:|:---:|:---:|:---:
-|[How it works](Home.md)|[Reading](ReadUtility.md)|**Writing**|[NdefMessages](NdefMessage.md) |[Exceptions](ExceptionHandling.md)
+|[How it works](Home)|[Reading](ReadUtility)|**Writing**|[NdefMessages](NdefMessage) |[Exceptions](ExceptionHandling)
 
-### ***Write utility***
----
-
-It is always possible to pass along some custom implementation of the interfaces, but this is how our implementation is made.
+## ***Write utility***
 
 The write class is seperated into several modules.
 There is the `NdefWriteUtility`, which goes over the really low level stuff.
@@ -84,16 +81,12 @@ This is the class which makes it convenient for you to write some data to the NF
         	}
     	}
 ```
-* These are all the exceptions which can be thrown by the library.
-
+* These are all the exceptions possibly being thrown by the library.
 ****
 Data is written to a tag with a certain payload header, indicating what sort of data is actually being written.
-This allows the Android System to discern between the apps which should be launched.
 
 For example : When you write a payload with header `NfcPayloadHeader.HTTP_WWW` , the data being written is automatically pre-fixed with `http://www.` when read..
 This does mean however, that your actual link stored in the tag, ***does not need that prefix again***, and thus including it again would result in an invalid URI.
-
-
 
 ****
 Should you encounter a discrepancy between the standards from the [NFC Forum] and our implementation, be sure to inform us!
