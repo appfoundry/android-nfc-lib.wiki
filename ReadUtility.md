@@ -2,7 +2,7 @@
 
 |Home | Reading NFC Tags | Writing NFC Tags | Creating NdefMessages | Exception Handling 
 |:--:|:---:|:---:|:---:|:---:
-|[How it works](Home.md)|**Reading**|[Writing](WriteUtility.md)|[NdefMessages](NdefMessage.md) |[Exceptions](ExceptionHandling.md)
+|[How it works](Home)|**Reading**|[Writing](WriteUtility)|[NdefMessages](NdefMessage) |[Exceptions](ExceptionHandling)
 ## ***Read Utility***
 
 For reading an NFC tag we have added some convenience methods.
